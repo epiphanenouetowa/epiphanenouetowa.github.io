@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://epiphanenouetowa.github.io/sitemap.xml
